@@ -1,7 +1,7 @@
 <h1 align="center">AUXILIARY 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Programer,dadakan;Full-Stack+Web3+Dev;Building+the+Future" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Programer+dadakan;Frontend+Web+Dev;Building+the+Future" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -14,8 +14,6 @@
 ---
 
 ## What I Do?
-
-front-end web
 ---
 
 ## Tech Stack (⚆_⚆)
