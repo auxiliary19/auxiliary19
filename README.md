@@ -1,7 +1,7 @@
 <h1 align="center">AUXILIARY 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Blockchain+Engineer;Full-Stack+Web3+Dev;Hackathon+Winner;Building+the+Future" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Blockchain+Engineer;Full-Stack+Web3+Dev;Building+the+Future" alt="Typing SVG">
 </p>
 
 <p align="center">
@@ -39,8 +39,7 @@ front-end web
 <div align="center">
   <table>
     <tr>
-      <td valign="center"><a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=dante4rt&show_icons=true&include_all_commits=false&theme=buefy&hide_border=true&hide=issues" alt="Dante4rt's github stats" /></a></td>
-      <td valign="center"><a href="#"><img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=dante4rt&layout=compact&theme=buefy&hide_border=true" alt="Top Langs" /></a></td>
+      
     </tr>
   </table>
 </div>
