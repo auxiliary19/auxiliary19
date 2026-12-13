@@ -1,7 +1,7 @@
-<h1 align="center">AUXILIARY 👋</h1>
+<h1 align="center">AUXILIARY </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Programmer+modal+AI+AGENT;Frontend+Web+Developer;Building+the+Future" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Programmer+modal+AI+AGENT🗿;Frontend+Web+Developer;Building+the+Future" alt="Typing SVG">
 </p>
 
 ---
