@@ -1,23 +1,23 @@
-<h1 align="center"> AUXILIARY </h1>
+<h1 align="center">AUXILIARY</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Programmer+modal+AI+AGENT🗿;Frontend+Web+Developer;Building+the+Future" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Backend+Developer;Python+Enthusiast+modal+AI+AGENT🗿;Automation+%26+AI+Tools;Building+the+Future" alt="Typing SVG">
 </p>
 
 ---
 
-## What I Do?
+What I Do?
+
+- ⚙️ Backend Development: Building logic, server-side apps, and APIs using Python.
+- ⚡ Automation & CLI: Exploring automation tools, utilities, and AI-assisted workflows.
+- 🛠️ Problem Solving: Turning raw logic into practical, working Python solutions.
+
 ---
-- 🚀 Crafting responsive, modern, and high-performance user interfaces.
-- ⚡ Exploring automation tools, CLI utilities, and AI-assisted workflows.
-- 🛠️ Building practical Python & JavaScript solutions.
 
-## Tech Stack (⚆_⚆)
+Tech Stack (⊙_⊙)
 
-</p>
-
-###  Frontend: HTML5, CSS3, JavaScript (ES6+), React, Tailwind CSS
-###  Tools & Environment: Git, GitHub, VS Code, Python, FFmpeg, Node.js
+💻 Backend & Language: Python
+🧰 Tools & Environment: Git, GitHub, VS Code, FFmpeg, Node.js
 
 <p align="left">
   
