@@ -8,6 +8,7 @@
 
 What I Do?
 
+- 🤖 Vibecoding : Coding with AI. Less syntax, more building.
 - ⚙️ Backend Development: Building logic, server-side apps, and APIs using Python.
 - ⚡ Automation & CLI: Exploring automation tools, utilities, and AI-assisted workflows.
 - 🛠️ Problem Solving: Turning raw logic into practical, working Python solutions.
